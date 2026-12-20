@@ -1,0 +1,53 @@
+{
+  "name": "dsh-first-light",
+  "version": "1.2.0",
+  "description": "FIRST LIGHT — an original startup experience for DeepSeek Harness: a four-beat beacon opening with Web Audio effects, original J.A.R.V.I.S.-style synthesized voice lines, Wallpaper Engine glass liaison, and a cross-dissolve into a local transition film. Two light palettes, editable headlines, instant preview from Settings → Startup screen.",
+  "license": "MIT",
+  "author": "YUAN",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "startup-screen",
+    "splash",
+    "first-light"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}

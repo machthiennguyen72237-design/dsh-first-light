@@ -1,0 +1,6 @@
+# dsh-first-light — DSH bundle patch.
+# Installed by DSH Plugin Manager; the Host row injects FIRST LIGHT into the
+# first HTML paint and the browser half registers the settings section.
+- insert:
+    - id: dsh-first-light
+      name: dsh-first-light
