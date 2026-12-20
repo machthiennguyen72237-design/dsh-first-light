@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'dsh-first-light-1.2.0.tgz'
+  workflow_dispatch:
 
 permissions:
   contents: write
